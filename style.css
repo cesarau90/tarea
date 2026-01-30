@@ -1,0 +1,40 @@
+body {
+    padding: 20px;
+    background-color: lightblue;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.card {
+    padding: 15px;
+}
+
+#opcion1 {
+    background-color: pink;
+}
+
+#opcion2 {
+    background-color: lightyellow;
+}
+
+#opcion3 {
+    background-color: lightcyan;
+}
+
+#mejor-opcion {
+    background-color: lightgreen;
+    padding: 15px;
+}
+
+.img {
+    width: 200px;
+    height: 200px;
+}
+
+nav a {
+    margin-right: 15px;
+}
